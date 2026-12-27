@@ -6,6 +6,11 @@ Last updated: 2026-12-24 (Asia/Singapore). **This is the living execution index*
 
 Chief Token Officer (formerly Token Police). Retain the legacy download alias, IndexedDB name, export schema, and browser bridge identifiers. Historical references below use the name at the time.
 
+## P0 · Chrome Web Store distribution (2026-12-28)
+
+- [ ] Prepare the Chrome Web Store listing, permissions rationale, privacy disclosures, review package and automatic update plan. No submission yet.
+- [ ] Before directing existing users to the store, test extension ID continuity and a verified local migration and rollback for settings, Playbooks and IndexedDB history. Analytics JSON alone is not a restore path. Keep manual upgrades available until migration is proven.
+
 ## Product guardrails
 
 - AI Usage Analytics for non-programmers and AI-native knowledge workers: monitor usage, understand patterns, keep exportable timestamped account observations. Preserve Cross-check/Dispatch/Share; no full orchestration platform or proprietary UI clone.
