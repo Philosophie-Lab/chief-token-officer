@@ -1,6 +1,17 @@
 // Landing page copy. UI labels are escaped by the build. Demo strings are shared by the interactive examples.
 export default {
   "ui": {
+    "updateLink": "Update safely",
+    "updateHint": "Already installed? Follow the update steps below instead of loading a second copy.",
+    "updateWarn": "Keep the same Chrome profile and folder. Never remove the extension.",
+    "updateLegacy": "v1.9.4 may say “up to date”. Links in v1.9.5 may lead to the old site. Use the ZIP below.",
+    "updateFind": "In chrome://extensions, turn on Developer mode. Note the extension ID and original folder under Details. If you can’t find the folder, stop.",
+    "updateBackup": "Export all available Analytics history as JSON for reference. This is not a full backup. Close Chrome and make a private backup of your Chrome profile and original extension folder.",
+    "updateCopy": "Unzip separately. Copy the contents into the original folder and replace matching files. Keep manifest.json at the same level. Do not rename or move the folder.",
+    "updateReload": "Reopen Chrome. In chrome://extensions, click ↻ on the original card. Check the version, ID, history and settings before deleting any backups.",
+    "updateStop": "Missing data? Stop. Check the profile, folder and ID. Do not uninstall, clear storage or load another copy.",
+    "updateDownload": "Download the latest ZIP",
+
     "quotaLeft": "Quota left",
     "exampleLabel": "Example",
     "dayReset": "Resets in 1 day",
