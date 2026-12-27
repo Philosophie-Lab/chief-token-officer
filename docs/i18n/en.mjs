@@ -1,6 +1,11 @@
 // Landing page copy. UI labels are escaped by the build. Demo strings are shared by the interactive examples.
 export default {
   "ui": {
+    "quotaLeft": "Quota left",
+    "exampleLabel": "Example",
+    "dayReset": "Resets in 1 day",
+    "hourReset": "Resets in 59 min",
+    "tomorrowReset": "Resets in 23 hours",
     "navWhy": "Why",
     "navMonitor": "Monitor",
     "navOrchestrate": "Orchestrate",
@@ -50,7 +55,7 @@ export default {
     "stretch": "I stretched!",
     "reminder": "See reminder ↗",
     "watch": "Watch steps 3 and 4 in Chrome",
-    "video": "Turn on Developer mode, then select Load unpacked. This recording shows an earlier version with a different name and icon.",
+    "video": "Select the unzipped folder that contains manifest.json. When the Chief Token Officer card appears, you’re all set.",
     "faqLabel": "FAQ",
     "subQ": "Do I need another subscription?",
     "subA": "No. The extension is free. You use your existing accounts, with each AI provider’s own limits and charges.",
